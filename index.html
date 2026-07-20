@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mandelbulb · Heartbeat Hologram</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+<canvas id="glcanvas"></canvas>
+<div class="hud">
+<div class="hud-top">
+<div class="brand">◆ MANDELBULB <b>N-8</b> · HEARTBEAT HOLOGRAM</div>
+<div class="readout">
+<div class="big" id="bpmBig">72</div>
+<div class="lbl">BPM LIVE</div>
+</div>
+</div>
+
+    <div class="legend-panel">
+<div>
+<div class="legend-label">SHAPE · YOUR PULSE</div>
+<div class="legend-row" id="shapeState">Calm <span class="sub">— slow turn, smooth silhouette</span></div>
+</div>
+<div>
+<div class="legend-label">COLOUR · YOUR RHYTHM HEALTH</div>
+<div class="legend-row" id="colourState"><span class="dot" id="colourDot"></span>Neutral <span class="sub">— settling in between</span></div>
+</div>
+</div>
+
+    <div class="dock">
+<div class="row">
+<div class="control">
+<label>BPM <span id="bpmOut">72</span></label>
+<input type="range" id="bpm" min="40" max="180" value="72" step="1">
+</div>
+<div class="control">
+<label>HRV (ms) <span id="hrvOut">35</span></label>
+<input type="range" id="hrv" min="10" max="100" value="35" step="1">
+</div>
+</div>
+<div class="themes">
+<button class="theme-chip active" data-theme="ember">Ember</button>
+<button class="theme-chip" data-theme="ocean">Ocean</button>
+<button class="theme-chip" data-theme="aurora">Aurora</button>
+<button class="theme-chip" data-theme="monochrome">Monochrome</button>
+</div>
+<div class="wave-wrap">
+<span class="lbl">GAPS BETWEEN BEATS</span>
+<canvas id="wave" width="400" height="36"></canvas>
+</div>
+</div>
+</div>
+</div>
+<script src="main.js"></script>
+</body>
+</html>
